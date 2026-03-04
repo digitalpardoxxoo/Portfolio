@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Terminal, Shield, BookOpen, ExternalLink, Github, Linkedin, Mail, Code, Zap, Target } from 'lucide-react';
 import { Canvas } from '@react-three/fiber';
 import { PresentationControls, Environment, Float, ContactShadows } from '@react-three/drei';
+import { Analytics } from '@vercel/analytics/react';
 import FlipperModel from './FlipperModel.jsx';
 import MatrixBackground from './MatrixBackground.jsx';
 import './index.css';
@@ -28,7 +29,6 @@ function App() {
   const [introSequence, setIntroSequence] = useState([]);
   const [showIntro, setShowIntro] = useState(true);
   const [slideUp, setSlideUp] = useState(false);
-  const fullText = "Raghav Mahajan";
 
   useEffect(() => {
     const lines = [
@@ -323,6 +323,7 @@ function App() {
           <p>© {new Date().getFullYear()} Cybersec Student. All systems operational.</p>
         </div>
       </footer>
+      <Analytics />
     </div>
   );
 }
